@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1::before {
+        content: "😘";
+    }
+    h1::after{
+        content: "😒";
+    }
+    p::first-letter{
+        color: aqua;
+        font-size: 40px;
+    }
+    p::after{
+        content: "😜";
+    }
+    .text{
+        width: 300px;
+        height: 400px;
+        border: 3px solid red;
+    }
+    .test-test::first-line{
+        color: blueviolet;
+        font-size: 30px;
+    }
+    .test-test::selection{
+        background-color: pink;
+        color: yellow;
+    }
+    .input::placeholder{
+        font-size: 20px;
+        background-color: blueviolet;
+    }
+    
+</style>
+<body>
+    <h1>hello</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti exercitationem mollitia incidunt vitae illum cumque fugit qui eligendi architecto, earum rem culpa soluta obcaecati commodi! Doloremque odit voluptatem laborum amet?</p>
+    <div class="text">
+        <p class="test-test">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam eius sunt blanditiis enim natus, dolorem quia eligendi culpa cupiditate illum nobis obcaecati consequatur, aperiam saepe autem! Suscipit quas beatae earum.</p>
+    </div>
+    <input type="text" placeholder="Enter username">
+</body>
+</html>

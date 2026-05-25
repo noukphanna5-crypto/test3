@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .form-img{
+        width: 1000px;
+        height: 800px;
+        margin: auto;
+        padding: 50px;
+        margin-top: 30px;
+        background-image: url(https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSekAvO7ArN9hADyDap35qEypfLrbIQkQf4QktCEtHDvNHmTfpw);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .form{
+        width: 450px;
+        height: 550px;
+        margin: auto;  
+        box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px ;
+        backdrop-filter: blur(9px);
+        border-radius: 10px;
+        padding: 30px;
+    }
+    .form h3{
+        color: white;
+    }
+    .form input{
+        width: 100%;
+        height: 40px;
+        padding: 5px 10px;
+        background-color: transparent;
+        outline: none;
+        border: 2px solid white;
+        border-radius: 5px;
+        color: white;
+    }
+    ::placeholder{
+        color: white;
+    }
+    .checkbox{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: white;
+    }
+    .checkbox input{
+        width: 25px;
+    }
+    .form button{
+        width: 120px;
+        height: 40px;
+        margin-left: 150px;
+        border-style: none;
+        background-color: aquamarine;
+        border-radius: 5px;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+    }
+
+
+</style>
+<body>
+    <div class="form-img">
+        <div class="form">
+            <h3>Username</h3>
+            <input type="text" placeholder="@phanna45">
+            <br><br>
+            <h3>Email</h3>
+            <input type="text" placeholder="1232@gmail.com">
+            <br><br>
+            <h3>Password</h3>
+            <input type="text" placeholder="$^&#9472">
+            <br><br>
+            <h3>Confirm</h3>
+            <input type="text" placeholder="$^&#9472">
+            <br><br>
+            <div class="checkbox">
+                <input type="checkbox" >
+                <h4>Remember me</h4>
+            </div>
+            <button>Register</button>
+
+        </div>
+    </div>
+</body>
+</html>

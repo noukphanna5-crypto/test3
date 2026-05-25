@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+*{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .parent{
+        width: 1200px;
+        height: 1040px;
+        padding: 10px;
+        margin-left: 20px;
+        margin-top: 20px;
+        border: 2px solid black;
+    }
+    .child1{
+        width: 100%;
+        height: 200px;
+        background-color: rgb(43, 226, 144);
+        display: flex;
+        margin: 4px;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .child2{
+        width: 100%;
+        height: 200px;
+        background-color: rgb(255, 47, 203);
+        display: flex;
+        margin: 4px;
+        justify-content: center;
+        align-items: center;
+    }
+    .child3 .kon1{
+        width: 30%;
+        height: 400px;
+        background-color: rgb(128, 60, 0);
+        display: flex;
+        margin: 4px;
+        justify-content: center;
+        align-items: center;
+    }
+    .child3{
+        display: flex;
+        width: 100%;
+        height: 400px;
+        margin: 4px;
+    }
+    .child3 .kon2 {
+        width: 69%;
+        height: 200px;
+       
+    }
+    .kon2 .kon21{
+        width: 100%;
+        height: 198px;
+        background-color: rgb(42, 165, 136);
+        display: flex;
+        margin: 4px;
+        justify-content: center;
+        align-items: center;
+    }
+    .kon2 .kon22{
+        width: 100%;
+        height: 198px;
+        background-color: rgb(255, 127, 127);
+        display: flex;
+        margin: 4px;
+        justify-content: center;
+        align-items: center;
+    }
+    .child4{
+        width: 100%;
+        height: 200px;
+        background-color: rgb(49, 43, 226);
+        display: flex;
+        margin-top: 8px;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+
+<body>
+    <div class="parent">
+        <div class="child1">
+            <h1>Header</h1>
+        </div>
+        <div class="child2">
+            <h1>Navigate</h1>
+        </div>
+        <div class="child3">
+            <div class="kon1">
+                <h1>Aside</h1>
+            </div>
+            <div class="kon2">
+                <div class="kon21">
+                    <h1>Content</h1>
+                </div>
+                <div class="kon22">
+                    <h1>Section</h1>
+                </div>
+            </div>
+        </div>
+        <div class="child4">
+            <h1>Footer</h1>
+        </div>
+    </div>
+</body>
+</html>
